@@ -1,216 +1,218 @@
 window.EXAM_DATA = {
-  meta: { testNumber: 17 },
+  meta: { testNumber: 18 },
 
+  // r1 topic: AI in healthcare
   r1: {
     segs: [
-      "For decades, space agencies around the world have competed to push the boundaries of human knowledge by launching ambitious missions beyond Earth's atmosphere.",
-      " advances ",
-      " allowed ",
-      " to ",
-      " spacecraft ",
-      " of surviving extreme interplanetary conditions. ",
-      " worldwide ",
-      " data ",
-      " by ",
-      " probes ",
-      " the surface of Mars and analyzing soil composition.",
-      " These findings have brought humanity closer to answering whether life could exist on other planets. Space exploration continues to inspire new generations of scientists, engineers, and dreamers worldwide."
+      "Artificial intelligence is quietly transforming the way doctors diagnose and treat patients, offering tools that can process vast amounts of medical data with remarkable speed and precision.",
+      " currently ",
+      " these ",
+      " report ",
+      " cases ",
+      " with greater accuracy and speed. ",
+      " diagnosis, ",
+      " systems ",
+      " helping ",
+      " accelerate ",
+      " discovery worldwide.",
+      " While questions about privacy and accountability remain unresolved, the potential for AI to improve health outcomes on a global scale is increasingly difficult to ignore. Experts agree that human oversight will remain essential as these technologies continue to evolve."
     ],
     blanks: [
-      { prefix: "Rec",   suffix: "ent",    ans: "recent"      },
-      { prefix: "ha",    suffix: "ve",     ans: "have"        },
-      { prefix: "engi",  suffix: "neers",  ans: "engineers"   },
-      { prefix: "des",   suffix: "ign",    ans: "design"      },
-      { prefix: "cap",   suffix: "able",   ans: "capable"     },
-      { prefix: "Scien", suffix: "tists",  ans: "scientists"  },
-      { prefix: "rec",   suffix: "eive",   ans: "receive"     },
-      { prefix: "gath",  suffix: "ered",   ans: "gathered"    },
-      { prefix: "rob",   suffix: "otic",   ans: "robotic"     },
-      { prefix: "expl",  suffix: "oring",  ans: "exploring"   }
+      { prefix: "Physi", suffix: "cians",   ans: "physicians"  },
+      { prefix: "us",    suffix: "ing",     ans: "using"       },
+      { prefix: "to",    suffix: "ols",     ans: "tools"       },
+      { prefix: "com",   suffix: "plex",    ans: "complex"     },
+      { prefix: "han",   suffix: "dled",    ans: "handled"     },
+      { prefix: "Bey",   suffix: "ond",     ans: "beyond"      },
+      { prefix: "intel", suffix: "ligent",  ans: "intelligent" },
+      { prefix: "a",     suffix: "re",      ans: "are"         },
+      { prefix: "resear",suffix: "chers",   ans: "researchers" },
+      { prefix: "dr",    suffix: "ug",      ans: "drug"        }
     ]
   },
 
   r2: {
     texts: [
       {
-        title: "Weekend Plans",
-        tag: "Text Messages",
-        content: "[Group: Weekend Crew]\nJake: Hey, anyone up for hiking at Pine Ridge on Saturday? Found a trail up to the viewpoint — about 4 hours round trip.\nLily: I'm in! What's the difficulty?\nJake: The trail app says moderate. Nothing too intense.\nLily: Perfect. Should we pack lunch?\nJake: Definitely bring food and plenty of water. The last section is pretty steep.\nTom: I'll come but I'm a bit out of shape lately. Is there a shorter option?\nJake: There's a 2-hour loop that skips the summit. Easier, still great views.\nTom: That sounds more my speed. Let's do it.\nLily: Great — meet at the trailhead at 8 AM?\nJake: 8 works. Dress in layers, it gets cold up top.",
+        title: "Your Enrollment is Confirmed — Digital Photography Basics",
+        tag: "Order Confirmation",
+        content: "Thank you for enrolling in Digital Photography Basics! Your registration has been confirmed.\nCourse Start Date: Monday, April 14\nFormat: 100% online, self-paced\nAccess Duration: 90 days from enrollment\nWhat's included: 12 video lessons, downloadable worksheets, and a final project with instructor feedback.\nYour login credentials have been sent to the email address on file. Please check your spam folder if you do not receive them within 10 minutes.\nImportant: Refunds are available within 7 days of purchase, provided no more than two lessons have been accessed. After this window, no refunds will be issued.\nFor support, contact help@learnhub.com or visit our Help Center.",
         qi: [0, 1, 2]
       },
       {
-        title: "Quick Start Guide — AirPure 3 Air Purifier",
-        tag: "Product Instructions",
-        content: "Step 1: Remove all packaging and place the unit on a flat, stable surface at least 20 cm from walls and furniture. Step 2: Slide open the back panel and confirm the pre-installed filter is secure. Replace filters every 6–8 months for optimal performance. Step 3: Plug into a standard outlet. Press and hold the power button for 2 seconds to start. Step 4: Select a fan speed using the Mode button. Auto Mode adjusts fan speed based on real-time air quality readings. Note: The red indicator light signals poor air quality — the unit will increase fan speed automatically until conditions improve. Do not expose the unit to direct sunlight or moisture.",
+        title: "Scheduled Maintenance Notice — Maple Court Residents",
+        tag: "Building Notice",
+        content: "Dear Residents, Please be informed that scheduled maintenance of the building's water supply system will take place on Thursday, April 17th, between 9:00 AM and 3:00 PM. Water service will be suspended for all units during this period. We recommend that residents store sufficient water in advance for drinking, cooking, and other essential needs. The elevator in Block B will also be temporarily out of service during the same period while electrical inspection work is carried out. Residents requiring mobility assistance should contact the building office by Wednesday, April 16th, so that arrangements can be made. We apologize for any inconvenience and appreciate your understanding. — Maple Court Management",
         qi: [3, 4, 5]
       },
       {
-        title: "Customer Review: The Lantern Bookshop",
-        tag: "Online Review",
-        content: "★★★★☆ — Posted by readingbird_88\n\nI've been coming to The Lantern Bookshop for about three years and it remains one of my favorite places in the city. The staff genuinely know their inventory — ask for a recommendation and you'll leave with something you didn't know you needed. The selection leans heavily toward literary fiction and independent presses, so if you're after mainstream bestsellers, you might be better served elsewhere.\n\nMy only gripe is the layout. Books are organized by theme rather than author or genre, which is charming in theory but frustrating in practice when you're looking for something specific. On one visit, it took me fifteen minutes to find a book I'd seen on the front table two weeks earlier.\n\nThat said, the café corner in the back serves excellent coffee. Worth visiting if you enjoy browsing without a destination in mind.",
+        title: "Career Advice Needed: Stay or Switch?",
+        tag: "Online Forum Post",
+        content: "Posted by quietquitter_92:\nI've been at my current company for four years. The pay is good, my manager is supportive, and the work-life balance is the best I've had. But lately I feel completely unchallenged — I do the same tasks every week and I've stopped learning anything new. A competitor just reached out with an offer: higher pay, a senior title, and a more demanding role. But I'd be giving up a lot of stability, and honestly, I'm scared of failing in a new environment.\nHas anyone faced something like this? How did you decide? Did you regret it?",
         qi: [6, 7, 8]
       },
       {
-        title: "Tech Swap Fair — Community Event",
-        tag: "Event Flyer",
-        content: "GOT OLD GADGETS? DON'T DUMP THEM — SWAP THEM.\nTECH SWAP FAIR | Saturday, May 10 | 10 AM – 4 PM | Civic Hall, Ground Floor\n\nBring your working or repairable electronics — phones, tablets, laptops, cameras, gaming devices — and trade, sell, or donate them.\n\nFREE entry for all residents. Sellers keep 100% of their earnings.\nRepair Corner: Volunteer technicians on site to assess and fix minor issues at no charge.\nDonation Bin: Donated devices go to a local school technology program.\n\nRules: All items must be clean and in working condition or clearly labeled 'for repair.' No large appliances. Sellers must register at the door. Arrive early — space is limited and first-come, first-served.",
+        title: "Lisbon Long Weekend — Day-by-Day Plan",
+        tag: "Travel Itinerary",
+        content: "Day 1 — Arrival & Alfama\nAfternoon: Check in near Rossio Square. Stroll through Alfama, Lisbon's oldest neighborhood, and visit São Jorge Castle for panoramic views.\nEvening: Dinner at a local tasca — try bacalhau (salt cod). Optional: Fado music show (book in advance, popular venues fill quickly).\n\nDay 2 — Belém & Culture\nMorning: Tram to Belém. Visit Jerónimos Monastery (allow 90 min) and the Tower of Belém.\nAfternoon: Pastéis de Belém for custard tarts — expect a queue. Nearby: MAAT contemporary art museum.\nEvening: Sunset drinks at a Chiado rooftop bar.\n\nDay 3 — Sintra Day Trip\nFull day: Train from Rossio Station (40 min). Visit Pena Palace and the surrounding forests. Return by early evening for a final dinner.",
         qi: [9, 10, 11]
       },
       {
-        title: "Wellness at Work — Monthly Newsletter",
-        tag: "Newsletter",
-        content: "SPOTLIGHT: THE CASE FOR MICRO-BREAKS\n\nNew internal data from our HR team shows that employees who take short, intentional breaks every 60–90 minutes report significantly higher focus and lower end-of-day fatigue than those who work through long uninterrupted stretches.\n\nWhat counts as a micro-break? Even two to five minutes away from the screen — stretching, refilling a water bottle, or simply looking out the window — appears to be enough to reset concentration. The key is consistency rather than duration.\n\nStarting next month, team leads are encouraged to build a 5-minute buffer into meeting schedules. We are also adding a 'Focus Hours' feature to the company calendar: from 10–12 AM daily, non-urgent messages will be automatically flagged for later review. We hope these small changes make a meaningful difference in how we all feel by Friday.",
+        // AI content here
+        title: "Are AI Chatbots Replacing Human Customer Service?",
+        tag: "Article",
+        content: "Over the past few years, companies ranging from small startups to global retailers have deployed AI-powered chatbots to handle customer inquiries. These systems respond instantly, operate around the clock, and manage thousands of conversations simultaneously — capabilities no human team can match at scale. Proponents argue that chatbots free up human agents to focus on complex, emotionally sensitive cases that require genuine empathy and judgment.\n\nCritics, however, point out that chatbots frequently misunderstand nuanced requests and leave frustrated customers stuck in repetitive loops before reaching a real person. Studies have found that satisfaction scores drop significantly when chatbot interactions fail to resolve an issue, particularly among older users less comfortable with automated systems.\n\nThe emerging consensus among industry experts is that the most effective model combines both: AI handles routine, high-volume queries while human agents are reserved for cases that require a personal touch.",
         qi: [12, 13, 14]
       }
     ],
     qs: [
       {
-        q: "What is the primary purpose of these text messages?",
+        q: "What is the main purpose of this order confirmation?",
         opts: [
-          "To discuss the physical fitness levels of each group member in detail",
-          "To coordinate plans for a group outdoor activity on the weekend",
-          "To recommend a hiking app to friends planning an upcoming trip",
-          "To debate the safety of attempting a difficult mountain trail"
+          "To provide login instructions for accessing a newly purchased online course",
+          "To confirm enrollment and outline the key details students need to get started",
+          "To advertise additional courses available on the LearnHub platform",
+          "To explain LearnHub's cancellation and refund policy in detail"
         ],
         ans: 1
       },
       {
-        q: "What can be inferred about Tom based on his messages?",
+        q: "What can be inferred about LearnHub's refund policy?",
         opts: [
-          "Tom has never been hiking before and is trying it for the first time",
-          "Tom prefers the summit trail but is being polite about his preference",
-          "Tom is willing to join but has concerns about the physical demands of the hike",
-          "Tom wants to cancel the trip but does not want to disappoint the others"
+          "Refunds are available to any student who requests one within thirty days of purchase",
+          "Students who request a refund must wait several business days for manual review",
+          "The policy is designed to prevent students from accessing significant course content before claiming a refund",
+          "Students who watch more than two lessons are automatically charged a cancellation fee"
         ],
         ans: 2
       },
       {
-        q: "What does Jake most likely mean by 'Dress in layers'?",
+        q: "What does the instruction to check the spam folder most likely suggest?",
         opts: [
-          "The trail requires hikers to wear specific types of certified outdoor clothing",
-          "Temperatures at higher elevations may be considerably colder than at the starting point",
-          "The weather along the trail changes rapidly and unpredictably throughout the day",
-          "The trailhead entrance enforces a strict clothing policy that all visitors must follow"
+          "Automated emails containing account credentials are sometimes intercepted by security filters",
+          "LearnHub sends multiple emails at once, which can cause delivery delays of several hours",
+          "The course confirmation and the credentials email are sent from two different addresses",
+          "Students must add LearnHub to their contacts list before any emails can be delivered"
+        ],
+        ans: 0
+      },
+      {
+        q: "What is the main purpose of this building notice?",
+        opts: [
+          "To apologize to residents for a water supply malfunction that has already occurred",
+          "To inform residents about upcoming maintenance that will temporarily affect essential services",
+          "To announce a permanent change to the building's elevator operating schedule",
+          "To remind residents of building rules regarding water usage during peak hours"
         ],
         ans: 1
       },
       {
-        q: "What is the main purpose of this product guide?",
+        q: "What can be inferred about residents requiring mobility assistance?",
         opts: [
-          "To advertise the health benefits of using an air purifier in the home",
-          "To explain how to set up and operate the AirPure 3 correctly",
-          "To compare the AirPure 3 with other air purifier models on the market",
-          "To provide troubleshooting steps for a unit that is not functioning properly"
+          "They will be required to vacate their units during the full maintenance period",
+          "They are expected to manage the elevator outage independently without any support",
+          "The management has arranged support options that are available to them upon request",
+          "They will be given exclusive access to a separate staircase during the outage"
+        ],
+        ans: 2
+      },
+      {
+        q: "What does 'store sufficient water in advance' most likely suggest to residents?",
+        opts: [
+          "The building's pipes have been malfunctioning for an extended period of time",
+          "Residents may have no access to running water for the duration of the maintenance window",
+          "The maintenance team will be consuming the building's water supply during their work",
+          "Residents will be billed for any water used after the suspension officially begins"
         ],
         ans: 1
       },
       {
-        q: "What can be inferred about Auto Mode from the guide?",
+        q: "What is the main purpose of this forum post?",
         opts: [
-          "Auto Mode requires the user to check air quality manually before it can activate",
-          "Auto Mode is available only on the premium models within the AirPure product line",
-          "Auto Mode is designed to reduce the need for manual adjustments by the user",
-          "Auto Mode shuts the unit down automatically once air quality has been restored"
+          "To seek advice from others who have faced a similar career crossroads",
+          "To announce a decision to leave their current job for a better opportunity",
+          "To ask for specific salary negotiation strategies before responding to the job offer",
+          "To complain about a lack of recognition and growth at their current workplace"
+        ],
+        ans: 0
+      },
+      {
+        q: "What can be inferred about the poster's current job?",
+        opts: [
+          "The poster's current role is in a highly competitive and fast-moving industry",
+          "The poster's manager has actively blocked them from taking on new responsibilities",
+          "The poster's current role provides comfort and security but limited professional growth",
+          "The poster is likely to be offered a promotion if they decide to stay at the company"
         ],
         ans: 2
       },
       {
-        q: "What does the red indicator light most likely signal to the user?",
+        q: "What does 'scared of failing in a new environment' most likely reveal about the poster?",
         opts: [
-          "The filter has reached the end of its recommended lifespan and must be replaced",
-          "The unit is currently operating at its maximum possible fan speed",
-          "The surrounding air quality has dropped to an unhealthy level",
-          "The unit is overheating and should be unplugged from the outlet immediately"
+          "The poster lacks the formal qualifications required by the role they were offered",
+          "The poster believes the competing company has unrealistically high performance expectations",
+          "The poster values stability and fears the uncertainty that major career changes bring",
+          "The poster had a previous negative experience when they last changed jobs"
         ],
         ans: 2
       },
       {
-        q: "What is the reviewer's main purpose in writing this review?",
+        q: "What is the main purpose of this travel itinerary?",
         opts: [
-          "To warn potential customers about a seriously negative experience at the store",
-          "To offer a balanced assessment of the bookshop for people considering a visit",
-          "To recommend the bookshop primarily for its café and overall atmosphere",
-          "To pressure the store into changing its current organizational system"
+          "To recommend Lisbon as the most affordable destination for European travelers",
+          "To provide a structured day-by-day guide for exploring Lisbon over a long weekend",
+          "To compare different neighborhoods in Lisbon for tourists planning an extended stay",
+          "To advertise specific hotels and dining venues in the greater Lisbon area"
         ],
         ans: 1
       },
       {
-        q: "What can be inferred about the reviewer's approach to reading?",
+        q: "What can be inferred about the Fado music show from the itinerary?",
         opts: [
-          "The reviewer reads exclusively from independent press publications",
-          "The reviewer primarily purchases mainstream bestsellers from larger chain stores",
-          "The reviewer values literary quality and the experience of discovery over popular trends",
-          "The reviewer visits the bookshop mainly for its café rather than the books themselves"
+          "It is typically included in the price of most hotel packages in the Alfama area",
+          "It is an obscure tradition that most tourists visiting Lisbon are unaware of",
+          "It is popular enough that last-minute attendance may not always be possible",
+          "It is most authentically experienced during daytime when performers are most active"
         ],
         ans: 2
       },
       {
-        q: "What does the reviewer most likely mean by 'charming in theory but frustrating in practice'?",
+        q: "What does the note 'expect a queue' at Pastéis de Belém most likely suggest?",
         opts: [
-          "The bookshop's layout looks attractive in photos but feels cramped when visited in person",
-          "The organizational concept is appealing as an idea but creates real inconvenience for shoppers",
-          "The theme-based sections contain interesting books that are difficult to find at a reasonable price",
-          "The staff describe the layout warmly but are ultimately unhelpful when asked for directions"
+          "The café is chronically understaffed and known for poor service at all hours",
+          "The reputation of this specific location draws a consistently large number of visitors",
+          "Visitors are required to purchase timed entry tickets before arriving at the café",
+          "The queue moves slowly due to the complex nature of the custard tart ordering process"
         ],
         ans: 1
       },
       {
-        q: "What is the main purpose of this event flyer?",
+        q: "What is the primary purpose of this article?",
         opts: [
-          "To recruit volunteer technicians for an ongoing electronics repair service",
-          "To promote a community event centered on reusing and exchanging electronics",
-          "To raise funds for a local school technology initiative through device sales",
-          "To advertise a business that professionally buys and resells secondhand devices"
+          "To argue that companies should immediately replace all human service agents with AI systems",
+          "To examine both the advantages and the limitations of AI chatbots in customer service",
+          "To present satisfaction data from companies that have recently adopted chatbot technology",
+          "To explain how AI chatbots are programmed and trained to handle customer inquiries"
         ],
         ans: 1
       },
       {
-        q: "What can be inferred about the organizers of this event?",
+        q: "What can be inferred about older users from the article?",
         opts: [
-          "The organizers are primarily motivated by generating profit from device transactions",
-          "The organizers are affiliated with a national electronics recycling corporation",
-          "The organizers aim to reduce electronic waste while supporting the local community",
-          "The organizers intend to develop the event into a permanent secondhand electronics store"
+          "Older users uniformly prefer telephone calls to any form of digital customer service",
+          "Older users tend to contact customer service with more complex or unusual problems",
+          "Older users may be disproportionately affected when automated systems fail to resolve issues",
+          "Older users give lower satisfaction scores regardless of the quality of service they receive"
         ],
         ans: 2
       },
       {
-        q: "What does 'first-come, first-served' most likely imply for attendees?",
+        q: "What does 'reserved for cases that require a personal touch' most likely suggest?",
         opts: [
-          "Sellers who arrive earliest will receive a larger percentage of their total earnings",
-          "Only the first fifty attendees of the day will be permitted to enter the hall",
-          "Arriving early increases the chance of securing a favorable selling or browsing position",
-          "Donors who arrive first will have their items displayed prominently near the entrance"
-        ],
-        ans: 2
-      },
-      {
-        q: "What is the primary purpose of this newsletter section?",
-        opts: [
-          "To announce new mandatory productivity rules that will apply to all company staff",
-          "To share internal findings and introduce workplace changes that support employee well-being",
-          "To report that employee productivity has declined significantly over the past quarter",
-          "To advertise a new wellness application available for employees to download"
-        ],
-        ans: 1
-      },
-      {
-        q: "What can be inferred about the company's current meeting culture?",
-        opts: [
-          "Employees at this company rarely experience back-to-back meetings during the workday",
-          "The company has already implemented a focus hours policy on a trial basis this year",
-          "Back-to-back meetings currently leave employees little time to mentally transition between tasks",
-          "Team leads have actively resisted proposed changes to the existing meeting schedule"
-        ],
-        ans: 2
-      },
-      {
-        q: "What does the phrase 'reset concentration' most likely suggest?",
-        opts: [
-          "Employees need to relearn how to focus effectively after extended periods of remote work",
-          "A brief mental pause allows the brain to recover and return to productive work more effectively",
-          "Concentration drops permanently in employees who work without any formally scheduled breaks",
-          "Employees must fully disconnect from all work in order to benefit meaningfully from any break"
+          "Human agents are better trained than AI to handle detailed technical product questions",
+          "Some customer service situations demand qualities — such as empathy and judgment — that AI lacks",
+          "Human agents are available only during limited hours when customer demand is at its highest",
+          "Companies intend to gradually phase out human roles as AI systems become more sophisticated"
         ],
         ans: 1
       }
@@ -220,172 +222,173 @@ window.EXAM_DATA = {
   r3: {
     passages: [
       {
-        title: "The Black Death and the Reshaping of Medieval Europe",
-        sub: "History",
-        qi: [0, 1, 2, 3, 4],
-        content: "The Black Death, which swept across Europe between 1347 and 1351, killed an estimated one-third to one-half of the continent's population. Carried by fleas on rats traveling along trade routes from Central Asia, the disease arrived through Mediterranean port cities and spread with devastating speed. Within four years, it had reached nearly every corner of the continent, from Sicily to Scandinavia.\n\nThe immediate human toll was catastrophic, but the long-term consequences proved equally transformative. The sudden loss of labor created unprecedented demand for workers, fundamentally shifting the power dynamic between landowners and peasants. Surviving laborers could now negotiate higher wages and greater freedoms, a development that accelerated the decline of the feudal system that had organized medieval society for centuries.\n\nThe Church, which had been the dominant institution in European life, suffered a severe crisis of authority. Unable to explain or prevent the plague, many clergy abandoned their duties, and those who stayed often died alongside their communities. Public confidence in religious institutions weakened considerably, contributing to the currents of doubt that would later fuel both the Renaissance and the Reformation.\n\nHistorians today view the Black Death not merely as a tragedy but as a catalyst for social, economic, and intellectual change — an event that, despite its horror, helped accelerate Europe's transition into the modern era."
-      },
-      {
-        title: "Coral Reef Bleaching: A Warning from the Ocean",
+        title: "The Science of Sleep: Why Rest is Not Optional",
         sub: "Life Sciences",
-        qi: [5, 6, 7, 8, 9],
-        content: "Coral reefs cover less than one percent of the ocean floor yet support approximately 25 percent of all marine species. These ecosystems depend on a delicate partnership between coral animals and microscopic algae called zooxanthellae, which live within coral tissue and supply up to 90 percent of the coral's energy through photosynthesis. When water temperatures rise even slightly above the normal range, corals become stressed and expel the algae, turning white in a process known as bleaching.\n\nBleached coral is not immediately dead. If temperatures return to normal quickly, algae can recolonize the tissue and the coral may recover. However, prolonged bleaching leaves coral severely weakened and highly susceptible to disease. If elevated temperatures persist for eight or more weeks, mortality rates rise sharply. The 2016 bleaching event on the Great Barrier Reef killed approximately 30 percent of its shallow-water corals in a single season.\n\nRising ocean temperatures driven by climate change have made mass bleaching events more frequent and more severe. Scientists warn that at current warming trajectories, bleaching events that once occurred every 25 to 30 years may occur annually by mid-century, leaving reefs no time to recover between episodes.\n\nThe decline of coral reefs carries consequences far beyond the ocean. Hundreds of millions of people worldwide rely on reef ecosystems for food, coastal protection, and income from tourism and fisheries."
+        qi: [0, 1, 2, 3, 4],
+        content: "Sleep is far more than a passive state of rest. During sleep, the brain undergoes an active maintenance process, consolidating memories formed during the day and clearing out metabolic waste products that accumulate during waking hours. Research has linked chronic sleep deprivation to a wide range of serious health outcomes, including cardiovascular disease, impaired immune function, and increased risk of type 2 diabetes.\n\nOne of the most significant discoveries in sleep research involves a network of fluid-filled channels called the glymphatic system, which becomes dramatically more active during sleep. This system flushes waste proteins — including those associated with Alzheimer's disease — out of brain tissue. Scientists believe that disrupted sleep over many years may allow these proteins to accumulate, potentially contributing to cognitive decline in later life.\n\nSleep architecture — the cyclical pattern of sleep stages a person moves through each night — is equally important. Rapid eye movement (REM) sleep, in particular, plays a critical role in emotional processing and creative thinking. Disrupting REM sleep, even while preserving total sleep time, has been shown to impair mood regulation and problem-solving ability the following day.\n\nPublic health experts now argue that sleep should be treated with the same seriousness as diet and exercise. Yet cultural attitudes in many societies continue to frame insufficient sleep as a badge of productivity rather than a health risk."
       },
       {
-        title: "The Bystander Effect: When Crowds Discourage Action",
+        // AI content here
+        title: "Automation and Anxiety: AI's Impact on the Workforce",
         sub: "Social Sciences",
+        qi: [5, 6, 7, 8, 9],
+        content: "The rapid advancement of artificial intelligence has renewed longstanding debates about the relationship between technology and employment. Unlike previous waves of automation — which primarily displaced routine manual labor — modern AI systems are increasingly capable of performing complex cognitive tasks, including legal research, financial analysis, and medical imaging interpretation. This has raised concerns that automation may, for the first time, be felt acutely by white-collar and professional workers.\n\nEconomists are divided on the long-term outlook. Optimists point to historical precedent: the industrial revolution and the rise of computers each initially displaced workers but ultimately generated more jobs than they eliminated, as new industries and roles emerged. Pessimists counter that AI differs from prior technologies in its speed of development and breadth of application, leaving workers and educational systems insufficient time to adapt.\n\nResearch from the McKinsey Global Institute estimates that up to 30 percent of current job tasks could be automated by the mid-2030s. However, analysts note that automating tasks is not equivalent to automating entire jobs; most roles involve a mix of automatable and non-automatable activities. Social intelligence, complex ethical judgment, and original creative thinking remain particularly resistant to automation.\n\nThe policy debate centers on how societies should prepare. Proposals range from expanded investment in retraining programs and lifelong learning to more ambitious ideas such as universal basic income as a buffer against structural unemployment."
+      },
+      {
+        title: "The Printing Press: Technology as Social Revolution",
+        sub: "History",
         qi: [10, 11, 12, 13, 14],
-        content: "In 1964, the murder of Kitty Genovese in New York City sparked widespread public outrage when reports claimed that 38 witnesses had observed the attack without intervening or calling for help. Though later investigations challenged the accuracy of those early accounts, the case prompted social psychologists John Darley and Bibb Latané to investigate a troubling question: why do people sometimes fail to help in emergencies when others are present?\n\nTheir research identified a phenomenon now called the bystander effect — the finding that individuals are less likely to offer assistance in an emergency when other people are nearby. Two key psychological mechanisms explain this pattern. The first is diffusion of responsibility: when a group witnesses an emergency, each person assumes that someone else will act, reducing the felt obligation of any single individual. The second is pluralistic ignorance: when people observe others remaining calm and passive, they interpret this as evidence that the situation is not actually an emergency, even when it is.\n\nImportantly, the bystander effect is not a sign of indifference or cruelty. Research shows that bystanders often feel strong distress but are paralyzed by uncertainty about what to do or fear of embarrassment. Awareness of the effect has practical consequences: safety training programs now teach people to overcome it by directly designating a specific person — 'You, in the red jacket, call 911' — rather than making a general appeal to a crowd."
+        content: "When Johannes Gutenberg developed the movable-type printing press around 1440, the impact on European society was far beyond what anyone could have anticipated. Before the press, books were laboriously copied by hand, primarily by monks, making them both scarce and prohibitively expensive. Literacy was largely confined to clergy and the ruling classes, who controlled what was written and who could read it.\n\nThe printing press shattered this monopoly on information. Within decades of its invention, millions of books and pamphlets were circulating across Europe. The cost of producing a text fell dramatically, making written material accessible to a much broader population and spurring a significant increase in literacy rates. Ideas could now travel faster than any political or religious authority could suppress them.\n\nThe consequences were profound and destabilizing. Martin Luther's Ninety-Five Theses, published in 1517, spread across Germany within weeks — a speed of dissemination that would have been impossible without the printing press. The Reformation that followed fundamentally restructured the religious landscape of Europe and contributed to decades of conflict. Scientific ideas also circulated more freely, providing the intellectual infrastructure for the Scientific Revolution of the seventeenth century.\n\nHistorians have called the printing press the first mass medium and, in many ways, the prototype for every information revolution that followed — from the telegraph to the internet. The lesson it offers is that technologies enabling rapid information spread rarely leave the societies that adopt them unchanged."
       }
     ],
     qs: [
       {
         q: "What is the main argument of this passage?",
         opts: [
-          "The Black Death was caused primarily by poor sanitation conditions in medieval European cities",
-          "The Black Death was a tragedy whose consequences were entirely negative for European civilization",
-          "Despite its enormous human cost, the Black Death also acted as a driver of major historical change",
-          "The Black Death was primarily responsible for ending institutional religious influence in Europe"
+          "Sleep deprivation is the primary driver of rising cardiovascular disease rates globally",
+          "The main function of sleep is to allow muscles and organs to recover from daily physical activity",
+          "Sleep serves essential biological functions that make adequate rest a genuine medical necessity",
+          "REM sleep is the single most important stage of sleep for overall physical health"
         ],
         ans: 2
       },
       {
-        q: "The word 'catalyst' in the final paragraph most nearly means:",
+        q: "The word 'consolidating' in the first paragraph most nearly means:",
         opts: [
-          "A tragedy that causes long-term psychological damage to an affected community",
-          "A negotiated resolution designed to settle a long-standing social conflict",
-          "Something that accelerates or triggers significant change in a system",
-          "A solution developed by authorities in direct response to a recurring crisis"
+          "Organizing and strengthening so that something becomes more permanent",
+          "Reviewing and categorizing information so it can be retrieved in the future",
+          "Erasing unnecessary or outdated information to free up mental resources",
+          "Transferring information between different regions of the brain during rest"
+        ],
+        ans: 0
+      },
+      {
+        q: "What can be inferred about the glymphatic system from the passage?",
+        opts: [
+          "The glymphatic system is unique to humans and is absent in other mammalian species",
+          "The glymphatic system primarily regulates body temperature during the sleep cycle",
+          "The brain's waste-clearing process depends significantly on adequate sleep to function properly",
+          "The glymphatic system can compensate for missed sleep by working more efficiently when active"
         ],
         ans: 2
       },
       {
-        q: "What can be inferred about the relationship between landowners and peasants before the Black Death?",
+        q: "Why does the author specifically mention Alzheimer's disease in the second paragraph?",
         opts: [
-          "Landowners held considerably more power over laborers than they would after the plague",
-          "Peasants regularly negotiated wages and moved freely between estates before the outbreak",
-          "Landowners and peasants maintained generally cooperative and equal working relationships",
-          "The medieval labor market already favored skilled agricultural workers who could demand better wages"
+          "To argue that Alzheimer's disease is directly caused by a lifetime of chronic sleep deprivation",
+          "To identify a specific waste protein that the brain produces in large quantities during sleep",
+          "To illustrate the potential long-term consequences of disrupting the brain's natural cleaning process",
+          "To suggest that current Alzheimer's treatments should focus primarily on improving patients' sleep"
         ],
-        ans: 0
+        ans: 2
       },
       {
-        q: "Why does the author devote the third paragraph specifically to discussing the Church?",
+        q: "What does the final paragraph most likely suggest about cultural attitudes toward sleep?",
         opts: [
-          "To show that the plague eroded a key institution of medieval authority, with lasting effects on European thought",
-          "To argue that the Catholic Church was primarily responsible for allowing the plague to spread",
-          "To explain how religious leaders developed the first systematic medical responses to the crisis",
-          "To compare the Church's institutional response with that of secular European governments"
-        ],
-        ans: 0
-      },
-      {
-        q: "What does the phrase 'despite its horror' in the final sentence most strongly suggest?",
-        opts: [
-          "Historians believe the Black Death's death toll has been significantly overstated over time",
-          "The author acknowledges that even deeply catastrophic events can generate meaningful historical change",
-          "The Black Death would have caused even greater damage had it occurred in the modern era",
-          "The author believes the plague's long-term positive effects clearly outweigh its human cost"
+          "Experts believe public attitudes toward sleep will naturally improve as more research becomes widely known",
+          "Cultural norms that treat insufficient sleep as a virtue may actively work against health at both individual and societal levels",
+          "The medical community has already succeeded in changing public behavior around diet and exercise and will replicate this with sleep",
+          "Insufficient sleep is primarily a problem in highly competitive, achievement-oriented professional environments"
         ],
         ans: 1
-      },
-      {
-        q: "What is the primary purpose of this passage?",
-        opts: [
-          "To argue that climate change is the sole cause of all current threats to marine biodiversity",
-          "To explain the process of coral bleaching and why its increasing frequency is cause for alarm",
-          "To compare the resilience of different coral reef systems found around the world",
-          "To describe the complete lifecycle of a coral reef ecosystem from formation to death"
-        ],
-        ans: 1
-      },
-      {
-        q: "As used in the passage, 'susceptible' most closely means:",
-        opts: [
-          "Resistant to harm due to prior environmental exposure or conditioning",
-          "Capable of recovering quickly once surrounding conditions return to normal",
-          "Vulnerable to damage or harm from additional stressors",
-          "Dependent on a specific partner organism for basic nutritional survival"
-        ],
-        ans: 2
-      },
-      {
-        q: "What can be inferred about zooxanthellae's role in coral health?",
-        opts: [
-          "The algae are responsible for the white color that bleached coral displays after expulsion",
-          "The algae are capable of surviving independently in open ocean water without any coral host",
-          "The loss of algae deprives coral of a critical energy source, leaving it severely weakened",
-          "The algae are more sensitive to rising water temperatures than the coral animals that host them"
-        ],
-        ans: 2
-      },
-      {
-        q: "What does the comparison between bleaching occurring 'every 25 to 30 years' versus 'annually by mid-century' most effectively illustrate?",
-        opts: [
-          "That accelerating bleaching frequency may leave reefs insufficient time to recover between events",
-          "That scientists remain uncertain about the actual pace at which ocean temperatures are rising",
-          "That bleaching frequencies differ significantly between reef systems in various parts of the world",
-          "That coral reefs have historically shown strong resilience against temporary ocean warming events"
-        ],
-        ans: 0
-      },
-      {
-        q: "What does the final paragraph most likely suggest about the stakes of coral reef decline?",
-        opts: [
-          "The economic losses from reef decline will be limited primarily to the coastal tourism industry",
-          "Scientists have already developed effective strategies to halt further reef deterioration at scale",
-          "The consequences of reef decline extend well beyond marine environments to directly affect human communities globally",
-          "Governments in reef-dependent regions are already taking sufficiently effective protective action"
-        ],
-        ans: 2
       },
       {
         q: "What is the main idea of this passage?",
         opts: [
-          "The Genovese case proved conclusively that urban residents are less helpful than those in rural areas",
-          "Psychological research has shown that the presence of others can reduce individuals' willingness to help in emergencies",
-          "People who fail to assist in emergencies are primarily driven by personal indifference or self-interest",
-          "Responsibility for public safety should always be formally assigned to trained emergency professionals"
+          "AI will inevitably eliminate more jobs than it creates, resulting in widespread structural unemployment",
+          "The impact of AI on employment is a genuinely contested issue with significant and unresolved policy implications",
+          "Historical precedent conclusively demonstrates that concerns about AI-driven unemployment are exaggerated",
+          "White-collar workers are categorically more vulnerable to automation than workers in manual labor sectors"
         ],
         ans: 1
       },
       {
-        q: "As used in the passage, 'paralyzed' most nearly means:",
+        q: "The word 'breadth' in the second paragraph most nearly means:",
         opts: [
-          "Physically unable to move due to a sudden and unexpected medical episode",
-          "Overwhelmed with emotion to the point of becoming openly distressed in a public setting",
-          "Rendered temporarily inactive by psychological pressure, uncertainty, or fear of embarrassment",
-          "Motivated to take action but legally prevented from doing so by formal social restrictions"
+          "The speed at which a new technology develops within a rapidly changing field",
+          "The potential for causing economic disruption across an entire national economy",
+          "The range or extent across many different domains or areas of application",
+          "The depth of specialized capability concentrated within a single domain"
         ],
         ans: 2
       },
       {
-        q: "What can be inferred about why directly naming a bystander is more effective than making a general appeal?",
+        q: "What can be inferred about how modern AI differs from previous waves of automation?",
         opts: [
-          "Most people in crowds respond more readily to loud voices than to quieter requests for help",
-          "Named individuals feel their personal responsibility is clearly identified and cannot be shared with others",
-          "General appeals to crowds fail because bystanders assume they are not the intended recipient",
-          "Specifically named individuals are assumed by onlookers to have prior emergency response experience"
+          "Previous automation technologies were primarily developed by governments rather than private companies",
+          "Previous automation mainly affected physical and repetitive tasks rather than knowledge-based professional work",
+          "Previous automation happened too gradually for most workers to notice any meaningful impact on their roles",
+          "Previous automation was strictly confined to manufacturing and had no measurable effect on the service sector"
         ],
         ans: 1
       },
       {
-        q: "Why does the author open the passage with the Kitty Genovese case?",
+        q: "Why does the author reference the industrial revolution and the rise of computers?",
         opts: [
-          "To suggest that early media reporting on public indifference has historically exaggerated the facts",
-          "To criticize the legal system for failing to hold bystanders formally accountable for their inaction",
-          "To present a real-world case that directly motivated the scientific research the passage explores",
-          "To argue that urban environments produce measurably higher rates of bystander inaction than rural ones"
+          "To argue that these historical patterns prove AI poses no genuine threat to modern employment",
+          "To illustrate why economists have repeatedly been wrong in their predictions about technology",
+          "To provide historical examples that support the view that transformative technologies can ultimately create new jobs",
+          "To suggest that today's workers should accept displacement as an inevitable feature of economic progress"
         ],
         ans: 2
       },
       {
-        q: "What does the passage most strongly suggest about the relationship between awareness and behavior?",
+        q: "What does the passage's discussion of policy proposals most likely suggest?",
         opts: [
-          "Simply learning about the bystander effect is sufficient to eliminate it in real emergency situations",
-          "People who understand psychological biases are more likely to act heroically in any public situation",
-          "Understanding the mechanisms behind a psychological tendency can help people actively work to override it",
-          "Psychological research on bystander behavior produces its most reliable results in laboratory settings only"
+          "Governments around the world have already agreed on a coordinated approach to AI-related job displacement",
+          "Retraining programs alone are widely considered sufficient to manage the full scale of the transition",
+          "The potential scale of disruption has prompted serious consideration of wide-ranging societal responses",
+          "Universal basic income is the most broadly accepted solution among economists studying automation"
+        ],
+        ans: 2
+      },
+      {
+        q: "What is the main argument of this passage?",
+        opts: [
+          "The printing press was significant primarily because it made books more affordable for ordinary people",
+          "Gutenberg's invention transformed Europe mainly through its effect on the institutional Church",
+          "The printing press illustrates how a single technology can fundamentally transform society by democratizing access to information",
+          "The printing press was the direct and sole cause of both the Reformation and the Scientific Revolution"
+        ],
+        ans: 2
+      },
+      {
+        q: "The word 'prohibitively' in the first paragraph most nearly means:",
+        opts: [
+          "Excessively, to a degree that prevents most people from obtaining something",
+          "Widely, such that a product becomes available to many different types of buyers",
+          "Gradually, in a way that takes many generations to become fully apparent",
+          "Selectively, in a way that restricts access to a specific and narrow group"
+        ],
+        ans: 0
+      },
+      {
+        q: "What can be inferred about literacy before the invention of the printing press?",
+        opts: [
+          "Literacy was broadly valued but restricted by religious authorities who viewed it as dangerous",
+          "Literacy was rare and concentrated among those who held social, religious, or political power",
+          "Literacy rates were already growing steadily before the printing press significantly accelerated the trend",
+          "Literacy was primarily a practical tool used by merchants rather than a marker of social status"
+        ],
+        ans: 1
+      },
+      {
+        q: "Why does the author specifically mention Luther's Ninety-Five Theses?",
+        opts: [
+          "To argue that the Protestant Reformation was entirely caused by the invention of the printing press",
+          "To give an example of a religious document that would not have survived without printed copies",
+          "To illustrate how printing technology could amplify the reach of ideas in ways that produced major historical consequences",
+          "To compare the speed of sixteenth-century information spread with communication speeds in the modern world"
+        ],
+        ans: 2
+      },
+      {
+        q: "What does the final sentence most strongly suggest about transformative information technologies?",
+        opts: [
+          "Every technology that enables rapid information sharing eventually becomes obsolete and is superseded",
+          "The internet is a more historically significant information technology than Gutenberg's printing press",
+          "Societies that adopt technologies enabling fast information spread should expect significant and lasting transformation",
+          "The printing press had a deeper and more lasting impact than any subsequent information technology in history"
         ],
         ans: 2
       }
@@ -394,86 +397,86 @@ window.EXAM_DATA = {
 
   w1: [
     {
-      ctx: "What do you usually do when you have free time?",
-      words: ["at", "I", "reading", "home", "enjoy", "often"],
-      ans: "I often enjoy reading at home."
+      ctx: "What is one reason you enjoy working from home?",
+      words: ["commute", "from", "saves", "Working", "home", "time"],
+      ans: "Working from home saves commute time."
     },
     {
-      ctx: "What is one quality you look for in a good friend?",
-      words: ["value", "who", "I", "honest", "is", "someone"],
-      ans: "I value someone who is honest."
+      ctx: "How do you deal with a heavy workload?",
+      words: ["big", "break", "into", "tasks", "I", "steps", "smaller"],
+      ans: "I break big tasks into smaller steps."
     },
     {
-      ctx: "What would you say to someone nervous before a job interview?",
-      words: ["deeply", "and", "just", "yourself", "breathe", "be"],
-      ans: "Just breathe deeply and be yourself."
+      ctx: "What advice would you give about time management?",
+      words: ["daily", "try", "follow", "a", "schedule", "to"],
+      ans: "Try to follow a daily schedule."
     },
     {
-      ctx: "What is one benefit of reading regularly?",
-      words: ["critical", "improves", "and", "thinking", "reading", "vocabulary"],
-      ans: "Reading improves vocabulary and critical thinking."
+      ctx: "How do you feel about learning new skills?",
+      words: ["new", "feel", "excited", "skills", "about", "I", "learning"],
+      ans: "I feel excited about learning new skills."
     },
     {
-      ctx: "What is one challenge of living in a big city?",
-      words: ["often", "in", "expensive", "is", "very", "housing", "cities"],
-      ans: "Housing in cities is often very expensive."
+      ctx: "What is one characteristic of a successful company?",
+      words: ["company", "to", "A", "its", "listens", "successful", "customers"],
+      ans: "A successful company listens to its customers."
     },
     {
-      ctx: "How do you prepare for an important exam?",
-      words: ["the", "before", "my", "notes", "I", "night", "review"],
-      ans: "I review my notes the night before."
+      ctx: "What would you recommend to someone moving to a new country?",
+      words: ["embrace", "the", "local", "to", "culture", "try"],
+      ans: "Try to embrace the local culture."
     },
     {
-      ctx: "What do you enjoy most about traveling?",
-      words: ["to", "love", "discover", "I", "new", "places"],
-      ans: "I love to discover new places."
+      ctx: "How do you stay motivated during a long project?",
+      words: ["myself", "small", "for", "set", "I", "goals", "weekly"],
+      ans: "I set small weekly goals for myself."
     },
     {
-      ctx: "How can someone improve their English skills?",
-      words: ["day", "practice", "to", "try", "every", "speaking"],
-      ans: "Try to practice speaking every day."
+      ctx: "What is one downside of using social media too much?",
+      words: ["much", "It", "your", "wastes", "time", "too", "of"],
+      ans: "It wastes too much of your time."
     },
     {
-      ctx: "What makes working in a team valuable?",
-      words: ["manageable", "more", "makes", "tasks", "teamwork"],
-      ans: "Teamwork makes tasks more manageable."
+      ctx: "How important is sleep for daily performance?",
+      words: ["your", "of", "sleep", "affects", "concentration", "lack"],
+      ans: "Lack of sleep affects your concentration."
     },
     {
-      ctx: "How has technology changed the way people work?",
-      words: ["anywhere", "work", "almost", "now", "can", "people"],
-      ans: "People can now work almost anywhere."
+      ctx: "What do you think about the rise of AI tools?",
+      words: ["cannot", "AI", "creativity", "replace", "human", "tools"],
+      ans: "AI tools cannot replace human creativity."
     }
   ],
 
   w2: {
-    situation: "You are a regular member of a local gym. Recently, the gym replaced its group fitness class schedule with a new one that significantly reduced the number of available sessions. Several classes you attended regularly have been removed entirely, including an early morning yoga session that you relied on before work. You have also noticed that the revised schedule has longer gaps between time slots, making it harder to fit any classes into your daily routine.",
+    situation: "You work as a junior designer at a creative agency. Your team recently completed a major branding project for a client, and you played a significant role in developing the visual concepts. However, in the final project summary email sent to the client and your manager, your contribution was not mentioned — only your senior colleague's work was highlighted. You feel your work deserved acknowledgment, and you want to raise this professionally.",
     tasks: [
-      "Specify which class or classes were removed from the schedule that most affected your regular routine.",
-      "Explain how the new schedule has impacted your ability to use the gym consistently.",
-      "Suggest a concrete change to the schedule that would better serve your needs as a member."
+      "Briefly describe your specific contribution to the branding project that was not mentioned in the summary.",
+      "Explain how the omission made you feel and why recognition matters to you professionally.",
+      "Politely request that your contribution be acknowledged in any future communications or documentation related to the project."
     ],
-    toLine: "info@peakfitnessgym.com",
-    subLine: "Feedback on the Updated Group Class Schedule",
+    toLine: "manager@creativeagency.com",
+    subLine: "Regarding Contribution Credit — Recent Branding Project",
     range: [80, 120],
-    rubric: "A gym member writing a professional email to provide feedback about a newly revised class schedule that has removed sessions they relied on, explaining the personal impact and proposing an improvement."
+    rubric: "A junior employee writing a professional email to their manager to raise the issue of unacknowledged work, describing their contribution, expressing how the omission felt, and requesting appropriate recognition."
   },
 
   w3: {
-    course: "Introduction to Environmental Studies",
+    course: "Media and Communication Studies",
     prof: {
-      name: "Prof. Nguyen",
-      msg: "This week we are examining one of the most debated questions in environmental policy: should governments ban single-use plastics entirely, or is it more practical to focus on improving plastic recycling infrastructure? Both approaches aim to reduce plastic pollution, but they rely on very different assumptions about where the solution lies. Which strategy do you believe would be more effective, and why?"
+      name: "Prof. Castellano",
+      msg: "This week we're debating how social media algorithms shape the information people encounter online. Some argue that algorithm-driven feeds create 'echo chambers' — exposing users only to content that reinforces existing views — and are therefore harmful to democratic discourse. Others believe individuals have the ability and responsibility to seek out diverse perspectives, and that algorithms simply serve existing preferences. Where do you stand on this issue, and why?"
     },
     sa: {
-      name: "Sophie",
-      txt: "I believe an outright ban is the only real solution. Recycling programs have existed for decades and plastic pollution has only gotten worse. The problem is that most plastic is simply not recyclable in practice — too contaminated or too costly to process. A ban removes the problem at the source rather than just managing consequences, which is the only approach that can actually work at scale."
+      name: "Yuki",
+      txt: "I think echo chambers are a serious and underappreciated danger. Most people don't actively seek out views that challenge their own — they rely on what the algorithm delivers. When platforms are designed to maximize engagement, they tend to amplify outrage and reinforce existing beliefs. This isn't a personal failure; it's a structural one, and it requires structural solutions like algorithmic transparency and meaningful platform regulation."
     },
     sb: {
-      name: "David",
-      txt: "A blanket ban sounds appealing but ignores practical reality. Single-use plastics serve critical functions in medicine, food safety, and low-income communities where alternatives are simply unaffordable. Improving recycling technology and infrastructure is a more realistic and equitable path forward, especially if paired with producer responsibility laws that hold manufacturers accountable for the waste their products generate."
+      name: "Omar",
+      txt: "I'd push back on blaming the algorithm. People have always sought out information that confirms their worldview — this predates social media entirely. Pointing to algorithms lets individuals off the hook for their own media literacy. The real solution is education, not regulation. Teach people how recommendation systems actually work and they'll make better, more intentional choices."
     },
     inst: "Share your own position on this debate. Support your argument with at least one specific reason or real-world example. Your response should be between 100 and 150 words.",
     range: [100, 150],
-    rubric: "Student contributing to an academic discussion on whether governments should ban single-use plastics outright or invest in improving plastic recycling infrastructure as the primary strategy for reducing plastic pollution."
+    rubric: "Student contributing to a discussion on whether social media algorithms bear primary responsibility for creating harmful echo chambers, or whether individual media literacy and responsibility is the more important factor."
   }
 };
